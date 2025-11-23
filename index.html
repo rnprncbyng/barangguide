@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangguide</title>
+    <link rel="shortcut icon" href="logofinal.png" type="image/x-icon"><!--logo-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+       <nav id="navbar">  <!--navbar-->
+        <ul class="navcon">
+            <li class="logo"><img src="logofinal.png" alt="logo" style="width: 5rem; border-radius: 20px;"></li>  
+            <li onclick="open(event)" class="hamburger"><i class="fa-solid fa-bars"></i></li>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Features">Features</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <li class="search-container">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" placeholder="Search..." />
+            </li>
+        </ul>
+
+         <ul class="navconM"> <!--dinoble ko lang para sa sidebar-->
+            <li onclick="exit(event)" class="hamburger"><i class="fa-solid fa-x"></i></li>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Features">Features</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <section class="Home" id="Home">  <!--Home section-->
+        <div class="hometxt">
+            <h1 style="color: #2a3b61">Baranggay Biringan</h1><span style="display: block; font-size: 1.3rem;font-style: italic; font-weight: 200; margin-top: -1rem; color: #4d5f89;">"Sa Dilim at Liwanag, Nagkakaisa"</span></h1> <!-- what baranggay -->
+            <h2 style=" color: #556487;">Together, we nurture a place where compassion fuels action, leadership earns trust, and every resident shares in the promise of growth.</h2>  <!-- Intro about barangguide -->
+            <div class="but">
+                <button type="button" style="color: rgb(72, 106, 192);;"><a href="#About">Explore</a></button>
+                <button type="button"><a href="#Features">What's New</a></button>
+            </div>
+            <img src="homee.jpg" alt="#">
+        </div>
+    </section>
+
+    <section class="About" id="About"><!--about section-->
+            <div class="aboutp">
+                <div class="aboutDes">
+                    <h3 style="color: rgb(86, 74, 74); font-size: 16px; font-weight: 500;">About us</h3>
+                    <h2>Our Story</h2>
+                    <p>Rooted in the heart of folklore and community spirit, Barangay Biringan—known to many as The Lost City—stands as a thriving haven where culture, mystery, and modern progress coexist. What began as a small settlement inspired by local legends has grown into a dynamic community dedicated to safety, 
+                      unity, and sustainable development.</p> 
+                </div>
+                <div class="highlights">
+                     <div class="highlight h1">
+                        <h2>5,000+ Residents</h2>
+                        <p>calling Biringan their home, forming a close-knit and welcoming community.</p>
+                    </div>
+                     <div class="highlight h2">
+                        <h2>20+ Initiatives</h2>
+                        <p>focused on health, livelihood, and environmental preservation.</p>
+                    </div>
+                    <div class="highlight h3">
+                        <h2>98% Satisfaction</h2>
+                        <p>reflecting our commitment to a peaceful, supportive, and service-oriented barangay.</p>
+                    </div>
+                    <div class="highlight h4">
+                        <h2>15+ Local Businesses</h2>
+                        <p>reflecting our commitment to a peaceful, supportive, and service-oriented barangay.</p>
+                    </div>
+                </div>
+            </div>
+            <img src="hall.png" alt="baragngay img">
+    
+        <div class="fnfcts">
+            <div class="mission">
+                <h2>Mission</h2>
+                <p>To create a harmonious community that preserves its cultural identity while embracing 
+                progress and ensuring the well-being of every resident.</p>
+            </div>
+              <div class="vision">
+                <h2>vision</h2>
+                <p>A safe, empowered, and sustainable barangay where tradition inspires
+                 development and every individual thrives.</p>
+            </div>
+        </div>
+    </section>
+
+  <section class="Features" id="Features"><!--feature section-->
+    <div class="feature-container">
+        <div class="carousel" id="carousel">
+            <div class="slide">
+                <h2 class="ctgry-title">Event</h2>
+                <div class="image-item img1">
+                    <img src="run.png" alt="Event image 1">
+                </div>
+                <div class="image-item img2">
+                    <img src="botb.png" alt="Event image 2">
+                </div>
+                <div class="image-item img3">
+                    <img src="spor.png" alt="image 3">
+                </div>
+            </div>
+            <div class="slide">
+                <h2 class="ctgry-title">Problem</h2>
+                <div class="image-item img1">
+                    <img src="Trash Probs.png" alt="Trash problems image">
+                </div>
+                <div class="image-item img2">
+                    <img src="Peace and order.png" alt="Peace and order image">
+                </div>
+                <div class="image-item img3">
+                    <img src="Community Concerns.png" alt="Community concerns image">
+                </div>
+            </div>
+            <div class="slide">
+                <h2 class="ctgry-title">Project</h2>
+                <div class="image-item img1">
+                    <img src="p1.png" alt="Project image 1">
+                </div>
+                <div class="image-item img2">
+                    <img src="p2.png" alt="Project image 2">
+                </div>
+                <div class="image-item img3">
+                    <img src="p3.png" alt="Project image 3">
+                </div>
+            </div>
+            <div class="slide">
+                <h2 class="ctgry-title">Awards</h2>
+                <div class="image-item img1">
+                    <img src="award1.png" alt="Awards image 1">
+                </div>
+                <div class="image-item img2">
+                    <img src="award2.png" alt="Awards image 2">
+                </div>
+                <div class="image-item img3">
+                    <img src="award3.png" alt="Awards image 3">
+                </div>
+            </div>
+            <div class="slide">
+                <h2 class="ctgry-title">Culture</h2>
+                <div class="image-item img1">
+                    <img src="culture1.png" alt=" image 1">
+                </div>
+                <div class="image-item img2">
+                    <img src="culture2.png" alt="Culture image 2">
+                </div>
+                <div class="image-item img3">
+                    <img src="culture3.png" alt="Culture image 3">
+                </div>
+            </div>
+        </div>
+        <button class="nav-button prev" onclick="prevSlide()" aria-label="Previous slide">&#10094;</button>
+        <button class="nav-button next" onclick="nextSlide()" aria-label="Next slide">&#10095;</button>
+        <p>Experience the heart and spirit of our barangay, where community, culture, and identity come alive.</p>
+    </div>
+</section>
+
+    <section class="services" id="Services"> <!--service section-->
+        <div class="srvcs-container">
+            <h1>Barangay <span style="color: rebeccapurple">Services</span></h1>
+            <div class="srvcs-grid">
+                <div class="box box1">
+                    <img src="clinic.png" alt="">
+                    <h3>Clinic Service</h3>
+                    <p>Provides basic healthcare services such as check-ups, first aid, 
+                        and consultations to ensure residents receive immediate care.</p>
+                </div>
+                <div class="box box2">
+                    <img src="emeergency.png" alt="">
+                    <h3>Emergnecy Service</h3>
+                    <p>Responds to accidents, medical emergencies, and disasters, 
+                        offering quick assistance during urgent situations.</p>
+                </div>
+                <div class="box box3">
+                    <img src="peace.png" alt="">
+                    <h3>Police Service</h3>
+                    <p>Maintains peace and order by enforcing local rules, 
+                        assisting with safety concerns, and responding to community incidents.</p>
+                </div>
+            </div>
+            <p class="servicep">Our goal is to offer helpful and dependable services that make life in our barangay safer, healthier,
+                 and more convenient for everyone.</p>
+        </div>
+    </section>
+
+    <section class="contact" id="Contact"><!--contact section-->
+        <div class="cntct-container">
+            <h2 class="h2c">Need More help?</h2>
+            <p class="pc">We are available for live support 24hours a day 7 days a week</p>
+            <div class="cntct">
+                <div class="box-contact">
+                    <img src="getintouch.png" alt="">
+                    <div class="txttt">
+                        <span style="color: rgb(101, 101, 209); font-weight: 550; margin-bottom: 4px;">Get in Touch</span>
+                        <p>We're happy to assist you, whenever you need us.</p>
+                    </div>
+                </div>
+                <div class="box-contact">
+                    <img src="feedbacl.png" alt="">
+                    <div class="txttt">
+                        <span style="color: rgb(101, 101, 209); font-weight: 550; margin-bottom: 4px;">Give Feedback</span>
+                        <p>Let us know your Feedback</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="fcontainer"><!--footer section/pinakadulo-->
+        <div class="footer">
+            <dix class="boxf">
+                <ul>
+                    <li style="margin-bottom: 16px; font-weight: 600;">Contact</li>
+                    <li>Barangguide co.</li>
+                    <li style="margin-bottom: 14px">IT 1-4 Group 6M's</li>
+                    <li>Biringan Passage, Corner Diwata Sts.,
+Barangay 000, City of Biringan,
+First District, Eastern Visayas Region (EVR), 6600, PH</li>
+                </ul>
+            </dix>
+            <dix class="boxf">
+                <ul>
+                    <li style="margin-bottom: 16px; font-weight: 600;">Office</li>
+                    <li style="margin-bottom: 16px; text-decoration: underline;">baragguide@support.org</li>
+                    <li>Tel:</li>
+                    <li>(02) 8765 4321</li>
+                    <li style="margin-bottom: 16px;">(032) 123 4567</li>
+                    <li>Baguio City, Philippines.</li>
+                </ul>
+            </dix>
+            <dix class="boxf">
+                <ul>
+                    <li style="margin-bottom: 16px; font-weight: 600;">Menu</li>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Features">Features</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </dix>
+        </div>
+        <div class="footimg"><img src="logofinal.png" alt="logo"></div>
+        </div>
+        <p>&copy; 2025 <i>Barangguide</i>. All rights reserved.</p>
+    </footer>
+    
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    const hamburgerOpen = document.querySelector('.navcon .hamburger');
+    const hamburgerClose = document.querySelector('.navconM .hamburger');
+    const navMenu = document.querySelector('.navconM');
+        if (hamburgerOpen) {
+            hamburgerOpen.addEventListener('click', function(event) {
+            event.preventDefault();
+                if (navMenu) {
+                    navMenu.style.display = 'flex';
+                    console.log('Menu opened');
+                }
+            });
+        }
+
+                if (hamburgerClose) {
+                    hamburgerClose.addEventListener('click', function(event) {
+                    event.preventDefault();
+                if (navMenu) {
+                    navMenu.style.display = 'none';
+                    console.log('Menu closed');
+                }
+            });
+        }
+    });
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".slide");
+    const totalSlides = slides.length;
+        function showSlide(index) {
+            if (totalSlides > 0) {
+                const carousel = document.getElementById("carousel");
+                if (carousel) {
+                    carousel.style.transform = `translateX(-${index * 100}%)`;
+                }
+            }
+        }
+        function nextSlide() {
+            if (totalSlides > 0) {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                showSlide(currentSlide);
+            }
+        }
+
+           function prevSlide() {
+            if (totalSlides > 0) {
+                currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                showSlide(currentSlide);
+            }
+        }
+        if (totalSlides > 0 && document.getElementById("carousel")) {
+            setInterval(nextSlide, 5000);
+        }
+</script>
+</body>
